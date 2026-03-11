@@ -14,6 +14,10 @@
 		8A8C28752F2A509B00221DBC /* MyAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8C28742F2A509B00221DBC /* MyAppTests.swift */; };
 		8A8C287F2F2A509B00221DBC /* MyAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8C287E2F2A509B00221DBC /* MyAppUITests.swift */; };
 		8A8C28812F2A509B00221DBC /* MyAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8C28802F2A509B00221DBC /* MyAppUITestsLaunchTests.swift */; };
+		8A8C288E2F2A550D00221DBC /* button.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8C288D2F2A550D00221DBC /* button.swift */; };
+		8A8C28902F2A581400221DBC /* VerticalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8C288F2F2A581400221DBC /* VerticalView.swift */; };
+		8A8C28922F2A5CDA00221DBC /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8C28912F2A5CDA00221DBC /* WeatherView.swift */; };
+		8A8C28942F2A67D300221DBC /* Weather.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8C28932F2A67D300221DBC /* Weather.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +48,10 @@
 		8A8C287A2F2A509B00221DBC /* MyAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8A8C287E2F2A509B00221DBC /* MyAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAppUITests.swift; sourceTree = "<group>"; };
 		8A8C28802F2A509B00221DBC /* MyAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		8A8C288D2F2A550D00221DBC /* button.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = button.swift; sourceTree = "<group>"; };
+		8A8C288F2F2A581400221DBC /* VerticalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerticalView.swift; sourceTree = "<group>"; };
+		8A8C28912F2A5CDA00221DBC /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
+		8A8C28932F2A67D300221DBC /* Weather.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Weather.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,6 +106,10 @@
 				8A8C28652F2A509800221DBC /* ContentView.swift */,
 				8A8C28672F2A509A00221DBC /* Assets.xcassets */,
 				8A8C28692F2A509A00221DBC /* Preview Content */,
+				8A8C288D2F2A550D00221DBC /* button.swift */,
+				8A8C288F2F2A581400221DBC /* VerticalView.swift */,
+				8A8C28912F2A5CDA00221DBC /* WeatherView.swift */,
+				8A8C28932F2A67D300221DBC /* Weather.swift */,
 			);
 			path = MyApp;
 			sourceTree = "<group>";
@@ -257,8 +269,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8A8C28922F2A5CDA00221DBC /* WeatherView.swift in Sources */,
 				8A8C28662F2A509800221DBC /* ContentView.swift in Sources */,
 				8A8C28642F2A509800221DBC /* MyAppApp.swift in Sources */,
+				8A8C28902F2A581400221DBC /* VerticalView.swift in Sources */,
+				8A8C28942F2A67D300221DBC /* Weather.swift in Sources */,
+				8A8C288E2F2A550D00221DBC /* button.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
